@@ -23,26 +23,13 @@ export default function Sidebar({ open, setOpen }) {
       path: "/transactions",
       icon: <Receipt size={18} />,
     },
-    {
-      title: "Budgets",
-      path: "/budgets",
-      icon: <Wallet size={18} />,
-    },
-    {
-      title: "Categories",
-      path: "/categories",
-      icon: <Tags size={18} />,
-    },
+    
     {
       title: "Insights",
       path: "/insights",
       icon: <BarChart3 size={18} />,
     },
-    {
-      title: "Settings",
-      path: "/settings",
-      icon: <Settings size={18} />,
-    },
+    
   ];
 
   return (
